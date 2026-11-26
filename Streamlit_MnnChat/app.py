@@ -1,6 +1,9 @@
 
 import streamlit as st
 from llama_cpp import Llama
+from streamlit_pdf_viewer import pdf_viewer
+
+pdf_viewer("resources/Build a basic LLM chat app.pdf")
 
 @st.cache_resource
 def model():
